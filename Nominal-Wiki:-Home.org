@@ -1,0 +1,9 @@
+* Nominal 
+Nominal is a Java library  designed to test compliance of identifier names with naming conventions.
+
+nominal provides a configuration language to represent identifier naming conventions that can be used to specify
+ conventions to test against. The language is described 
+
+
+* Getting Started
+There is a guide to getting started with nominal that describes the requirements and a typical system set up.
