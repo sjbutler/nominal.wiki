@@ -13,7 +13,8 @@ A Nominal instance is created by invoking one of the static methods in the class
 
 The ~Nominal~ class instance has a single method ~test~ that takes an instance of ~IdentifierName~ as an argument, and returns the instance annotated it according to the rule sets supplied. The extent to which the name conforms to the chosen naming conventions can be established by processing the annotations in the returned ~IdentifierName~ object. 
 
-The information required to populate the ~IdentifierName~ instance to be tested might come from a variety of sources. 
+The information required to populate the ~IdentifierName~ instance to be tested might come from a variety of sources. Nominal was originally a component in a tool chain that extracted identifier names and metadata from Java source code, split the names into component tokens or words, before adding part of speech tags. The purpose of that set of tools was to evaluate name quality in large scale empirical investigations. The process, however, mimics that of checking identifier name quality in an IDE, or at code checkin. The difference is that in a practical tool there may be an existing mechanism to acquire data. For example, the AST provided by an IDE contains data that can be processed further.  
+
 
 
 
